@@ -1,0 +1,17 @@
+{
+  "name": "ytmp3",
+  "version": "1.0.0",
+  "description": "YouTube to MP3 converter",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

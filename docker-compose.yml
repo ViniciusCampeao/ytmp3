@@ -1,0 +1,12 @@
+services:
+  ytmp3:
+    build: .
+    container_name: ytmp3
+    restart: unless-stopped
+    ports:
+      - "3005:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    mem_limit: 512m
+    cpus: 1.0
