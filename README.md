@@ -1,6 +1,6 @@
 # ytmp3
 
-Conversor YouTube → MP3 com streaming direto (não salva em disco).
+Conversor YouTube → MP3
 
 ## Stack
 
@@ -76,6 +76,4 @@ docker compose build --no-cache
 docker compose up -d
 ```
 
-## Aviso legal
-
-Use apenas para conteúdo que você tem o direito de baixar.
+Foi uma das formas que encontrei para fugir da insana quantidade de anuncios em sites do tipo...DIY
